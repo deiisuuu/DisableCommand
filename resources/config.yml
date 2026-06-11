@@ -1,0 +1,4 @@
+# Si vous souhaitez ne désactiver aucune commande, n'écrivez rien dans ce fichier.
+commands: 
+  - me
+  - kill
